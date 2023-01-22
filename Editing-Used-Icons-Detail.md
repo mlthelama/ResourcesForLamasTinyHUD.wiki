@@ -28,3 +28,4 @@ armor_clothing.png|[source](https://game-icons.net/1x1/lucasms/shirt.html)|[auth
 armor_light.png|[source](https://game-icons.net/1x1/delapouite/leather-armor.html)|[author](https://delapouite.com/)
 armor_heavy.png|[source](https://game-icons.net/1x1/lorc/lamellar.html)|[author](https://lorcblog.blogspot.com/)
 scroll.png|[source](https://game-icons.net/1x1/lorc/tied-scroll.html)|[author](https://lorcblog.blogspot.com/)
+arrow.png|[source](https://game-icons.net/1x1/lorc/branch-arrow.html)|[author](https://lorcblog.blogspot.com/)
