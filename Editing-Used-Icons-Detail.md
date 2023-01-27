@@ -32,3 +32,4 @@ arrow.png|[source](https://game-icons.net/1x1/lorc/branch-arrow.html)|[author](h
 handtohand.png|[source](https://game-icons.net/1x1/skoll/fist.html)|[author](https://game-icons.net/)
 katana.png|[source](https://game-icons.net/1x1/delapouite/katana.html)|[author](https://delapouite.com/)
 halberd.png|[source](https://game-icons.net/1x1/lorc/halberd.html)|[author](https://lorcblog.blogspot.com/)
+whip.png|[source](https://game-icons.net/1x1/lorc/whip.html)|[author](https://lorcblog.blogspot.com/)
