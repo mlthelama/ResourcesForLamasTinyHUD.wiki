@@ -30,3 +30,4 @@ armor_heavy.png|[source](https://game-icons.net/1x1/lorc/lamellar.html)|[author]
 scroll.png|[source](https://game-icons.net/1x1/lorc/tied-scroll.html)|[author](https://lorcblog.blogspot.com/)
 arrow.png|[source](https://game-icons.net/1x1/lorc/branch-arrow.html)|[author](https://lorcblog.blogspot.com/)
 handtohand.png|[source](https://game-icons.net/1x1/skoll/fist.html)|[author](https://game-icons.net/)
+katana.png|[source](https://game-icons.net/1x1/delapouite/katana.html)|[author](https://delapouite.com/)
