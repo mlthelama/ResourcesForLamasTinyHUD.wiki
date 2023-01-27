@@ -36,3 +36,4 @@ whip.png|[source](https://game-icons.net/1x1/lorc/whip.html)|[author](https://lo
 claw.png|[source](https://game-icons.net/1x1/lorc/barbed-nails.html)|[author](https://lorcblog.blogspot.com/)
 one_handed_sword.png|[source](https://game-icons.net/1x1/skoll/gladius.html)|[author](https://game-icons.net/)
 quarter_staff.png|[source](https://game-icons.net/1x1/delapouite/bo.html)|[author](https://delapouite.com/)
+pike.png|[source](https://game-icons.net/1x1/delapouite/war-axe.html)|[author](https://delapouite.com/)
