@@ -1,3 +1,5 @@
+Some Icons are used multiple times, still linked and under a different name, until I find better fitting Icons
+
 ## More info for Game-Icons
 File|Link|Author
 ---|---|---
