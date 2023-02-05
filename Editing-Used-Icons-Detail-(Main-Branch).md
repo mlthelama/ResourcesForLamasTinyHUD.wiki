@@ -50,3 +50,4 @@ potion_frost_resist.png |[source](https://game-icons.net/1x1/delapouite/magic-po
 potion_magic_resist.png |[source](https://game-icons.net/1x1/delapouite/magic-potion.html)|[author](https://delapouite.com/)
 torch.png |[source](https://game-icons.net/1x1/delapouite/torch.html)|[author](https://delapouite.com/)
 lantern.png|[source](https://game-icons.net/1x1/lorc/lantern-flame.html)|[author](https://lorcblog.blogspot.com/)
+mask.png|[source](https://game-icons.net/1x1/delapouite/spy.html)|[author](https://delapouite.com/)
