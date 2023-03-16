@@ -11,7 +11,7 @@ potion_default.png | potion_default.svg  |[source](https://game-icons.net/1x1/de
 spell_default.png | spell_default.svg  |[source](https://game-icons.net/1x1/lorc/rolling-energy.html)|[author](https://lorcblog.blogspot.com/)
 destruction.png | destruction.svg  |[source](https://game-icons.net/1x1/lorc/crowned-explosion.html)|[author](https://lorcblog.blogspot.com/)
 food.png | food.svg  |[source](https://game-icons.net/1x1/delapouite/bread.html)|[author](https://delapouite.com/)
-health_potion.png | health_potion.svg  |[source](https://game-icons.net/1x1/caro-asercion/round-potion.html)|[author](https://game-icons.net/)
+potion_health.png | potion_health.svg  |[source](https://game-icons.net/1x1/caro-asercion/round-potion.html)|[author](https://game-icons.net/)
 mace.png | mace.svg  |[source](https://game-icons.net/1x1/lorc/spiked-mace.html)|[author](https://lorcblog.blogspot.com/)
 axe_one_handed.png | axe_one_handed.svg  |[source](https://game-icons.net/1x1/lorc/battered-axe.html)|[author](https://lorcblog.blogspot.com/)
 rapier.png | rapier.svg  |[source](https://game-icons.net/1x1/skoll/stiletto.html)|[author](https://game-icons.net/)
